@@ -1,0 +1,156 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #263238;
+    background: #f4f7fb;
+}
+
+.name {
+    position:sticky;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 8%;
+    color: #ffffff;
+    background: #172a46;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.name h1 {
+    margin:0;
+    font-size:40px;
+    color: white;
+}
+
+.inf {
+    display: flex;
+    gap: 20px;
+}
+
+.inf a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.inf a:hover {
+    color: #63d6ff;
+}
+
+.hero,
+.about,
+.Education,
+.skills,
+.goals,
+.achievements,
+.projects,
+.contact {
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 24px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(31, 50, 81, 0.08);
+}
+
+.hero {
+    text-align: center;
+    background: linear-gradient(135deg, #1d3557, #457b9d);
+    color: #ffffff;
+}
+
+.hero h2 {
+    margin-top: 0;
+    color: #ffffff;
+}
+
+h1,
+h2,
+h3 {
+    color: #1d3557;
+}
+
+.institute {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.education-card {
+    min-height: 220px;
+    padding: 20px;
+    background: #f4f7fb;
+    border: 1px solid #dfe7f1;
+    border-left: 5px solid #457b9d;
+    border-radius: 8px;
+}
+
+.education-card h2 {
+    margin-top: 0;
+    font-size: 1.25rem;
+}
+
+ul,
+ol {
+    padding-left: 24px;
+}
+
+.projects a,
+.contact a {
+    display: inline-block;
+    margin: 6px 8px 6px 0;
+    padding: 8px 14px;
+    color: #ffffff;
+    background: #457b9d;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.projects a:hover,
+.contact a:hover {
+    background: #1d3557;
+}
+
+.contact p {
+    margin: 8px 0;
+}
+
+@media (max-width: 700px) {
+    .name {
+        position: static;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .inf {
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        margin-top: 10px;
+    }
+
+    .hero,
+    .about,
+    .Education,
+    .skills,
+    .goals,
+    .achievements,
+    .projects,
+    .contact {
+        margin: 16px 12px;
+        padding: 18px;
+    }
+
+    .institute {
+        grid-template-columns: 1fr;
+    }
+}
